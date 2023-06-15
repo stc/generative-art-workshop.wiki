@@ -23,4 +23,7 @@ _Lunch break_
 16.00 - 17.30 - Crypto Art Communities, Generative Art Scene, Blockchain and Protocols (discussion)
 
 ## Equipment used
-Laptop with Chrome or Firefox browser installed + Internet access for everyone (we will be working with web-based tools, references and examples)
+
+Laptop with Chrome or Firefox browser installed 
+
+Internet access (working with web-based tools, references and examples)
