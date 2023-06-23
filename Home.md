@@ -1,3 +1,5 @@
+2023. Jun 29 - 30 
+
 ## First day
 
 9.00 - 10.30 - Introduction (lecture)
