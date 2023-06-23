@@ -1,6 +1,4 @@
-2023. Jun 29 - 30 
-
-## First day
+## First day (June 29, 2023)
 
 9.00 - 10.30 - Introduction (lecture)
 
@@ -12,7 +10,7 @@ _Lunch break_
 
 16.00 - 17.30 - Programming Part 2 (hands-on)
 
-## Second day
+## Second day (June 30, 2023)
 
 9.00 - 10.30 - Early Computer Imaging (lecture)
 
